@@ -36,13 +36,13 @@
     <h1>Steven Eric De Bruycker</h1>
     <p class="subtitle">🎵 Music Artist &amp; 🎮 Indie Game Developer<br>Original songs &amp; fun mobile games from scratch ✨</p>
 
-    <a class="btn btn-music" href="https://distrokid.com" target="_blank" rel="noopener noreferrer">
+    <a class="btn btn-music" id="music-single-link">
       <span class="music-badge">🕯️ Emotional Single</span>
       <span class="music-title">🎧 Mama, Don't Let Go Tonight</span>
       <span class="music-sub">Stream on YouTube Music, Spotify &amp; Apple Music →</span>
     </a>
 
-    <a class="btn btn-music btn-music-last" href="https://distrokid.com" target="_blank" rel="noopener noreferrer">
+    <a class="btn btn-music btn-music-last" id="music-album-link">
       <span class="music-badge">🥳 Kölner Karnevalsalbum (10 Tracks)</span>
       <span class="music-title">🎶 Solang der Dom noch steht</span>
       <span class="music-sub">Jetzt auf Spotify, Apple Music &amp; Co. anhören →</span>
@@ -90,6 +90,8 @@
   </div>
   <script>
     var p = "https:" + "//";
+    document.getElementById("music-single-link").href = p + "distrokid" + ".com/hyperfollow/stevenericdebruycker/mama-dont-let-go-tonight";
+    document.getElementById("music-album-link").href = p + "distrokid" + ".com/hyperfollow/stevenericdebruycker/solang-der-dom-noch-steht";
     document.getElementById("doggy-link").href = p + "athletic-doggy-dash-run" + ".base44.app/privacy";
     document.getElementById("insta-link").href = p + "www.instagram" + ".com/steveneric8939";
     document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
