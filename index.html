@@ -3,13 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steven Eric De Bruycker – Mobile Game Developer</title>
+  <title>Steven Eric De Bruycker – Music &amp; Mobile Games</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 600px; margin: 0 auto; padding: 20px; background: #0f172a; color: #f8fafc; text-align: center; }
     .card { background: #1e293b; border: 1px solid #334155; padding: 26px 20px; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3); margin-bottom: 20px; }
     h1 { color: #ffffff; font-size: 1.5rem; margin-bottom: 6px; }
     .subtitle { color: #94a3b8; font-size: 0.95rem; margin-bottom: 24px; }
-    .btn { display: block; background: linear-gradient(135deg, #3b82f6, #2563eb); color: #fff; text-decoration: none; padding: 15px 18px; border-radius: 12px; font-weight: 600; margin: 12px 0; cursor: pointer; }
+    .btn { display: block; background: linear-gradient(135deg, #3b82f6, #2563eb); color: #fff; text-decoration: none; padding: 15px 18px; border-radius: 12px; font-weight: 600; margin: 12px 0; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-music {
+      background: linear-gradient(135deg, #f59e0b 0%, #db2777 50%, #7c3aed 100%);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 6px 20px rgba(219, 39, 119, 0.45);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .music-badge { display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1px; background: rgba(0, 0, 0, 0.28); padding: 2px 10px; border-radius: 999px; margin-bottom: 4px; font-weight: 700; }
+    .music-title { display: block; font-size: 1.05rem; font-weight: 700; }
+    .music-sub { display: block; font-size: 0.82rem; font-weight: 400; opacity: 0.92; margin-top: 2px; }
     .btn-reef { background: linear-gradient(135deg, #0d9488, #0f766e); }
     .btn-insta { background: linear-gradient(135deg, #e1306c, #c13584); }
     .btn-fb { background: linear-gradient(135deg, #1877f2, #0d65d9); }
@@ -22,9 +33,16 @@
 <body>
   <div class="card">
     <h1>Steven Eric De Bruycker</h1>
-    <p class="subtitle">🎮 Indie Mobile Game Developer<br>Building fun mobile games from scratch ✨</p>
-    <a class="btn" id="doggy-link">🐶 Doggy Dash – Info & Datenschutz</a>
-    <a class="btn btn-reef" href="roccos-reef.html">🏝️ Rocco’s Reef – Info & Datenschutz</a>
+    <p class="subtitle">🎵 Music Artist &amp; 🎮 Indie Game Developer<br>Original songs &amp; fun mobile games from scratch ✨</p>
+
+    <a class="btn btn-music" href="https://distrokid.com" target="_blank" rel="noopener noreferrer">
+      <span class="music-badge">🔥 Official Artist Page</span>
+      <span class="music-title">🎧 My Music &amp; Albums (Spotify &amp; More)</span>
+      <span class="music-sub">Stream all releases on DistroKid HyperFollow →</span>
+    </a>
+
+    <a class="btn" id="doggy-link">🐶 Doggy Dash – Info &amp; Datenschutz</a>
+    <a class="btn btn-reef" href="roccos-reef.html">🏝️ Rocco’s Reef – Info &amp; Datenschutz</a>
     <a class="btn btn-insta btn-flex" id="insta-link">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
       <span>Instagram (@steveneric8939)</span>
@@ -37,7 +55,7 @@
   <div class="card legal">
     <h2>Impressum (Angaben gemäß § 5 DDG)</h2>
     <p><strong>Steven Eric De Bruycker</strong><br>
-    App-Entwicklung & Online-Vertrieb<br>
+    App-Entwicklung &amp; Online-Vertrieb<br>
     Beilsbachstr. 22<br>
     54673 Neuerburg<br>
     Deutschland</p>
@@ -69,7 +87,7 @@
     document.getElementById("insta-link").href = p + "www.instagram" + ".com/steveneric8939";
     document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
     document.getElementById("contact-form").action = p + "formspree" + ".io/f/mrpqkanl";
-        var gc = document.createElement("script");
+    var gc = document.createElement("script");
     gc.setAttribute("data-goatcounter", p + "eamost1" + ".goat" + "counter" + ".com/count");
     gc.async = true; gc.src = "//gc.zgo.at/count.js";
     document.body.appendChild(gc);
