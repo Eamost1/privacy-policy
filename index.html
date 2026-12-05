@@ -3,78 +3,234 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steven Eric De Bruycker – Music &amp; Mobile Games</title>
+  <title>Steven Eric De Bruycker – Official Music Hub, Store & Mobile Games</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 600px; margin: 0 auto; padding: 20px; background: #0d0c0b; color: #f8fafc; text-align: center; }
-    .card { background: #171614; border: 1px solid #2e2a24; padding: 26px 20px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); margin-bottom: 20px; }
-    h1 { color: #ffffff; font-size: 1.5rem; margin-bottom: 6px; }
-    .subtitle { color: #a8a29e; font-size: 0.95rem; margin-bottom: 24px; }
-    .btn { display: block; background: linear-gradient(135deg, #3b82f6, #2563eb); color: #fff; text-decoration: none; padding: 15px 18px; border-radius: 12px; font-weight: 600; margin: 12px 0; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-music { background: linear-gradient(135deg, #f59e0b 0%, #db2777 50%, #7c3aed 100%); border: 1px solid rgba(255, 255, 255, 0.28); box-shadow: 0 6px 20px rgba(219, 39, 119, 0.45); padding: 16px 18px; margin: 12px 0; }
-    .btn-vote { background: linear-gradient(135deg, #e5a93b 0%, #b45309 100%); color: #0d0c0b; border: 1px solid rgba(255, 235, 180, 0.5); box-shadow: 0 6px 18px rgba(229, 169, 59, 0.35); margin: 12px 0 20px 0; }
-    .music-badge { display: inline-block; font-size: 0.70rem; text-transform: uppercase; letter-spacing: 1px; background: rgba(0, 0, 0, 0.28); color: #fff; padding: 2px 10px; border-radius: 999px; margin-bottom: 4px; font-weight: 700; }
-    .music-title { display: block; font-size: 1.08rem; font-weight: 700; }
-    .music-sub { display: block; font-size: 0.82rem; font-weight: 500; opacity: 0.92; margin-top: 2px; }
-    .btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
-    .btn-grid .btn { margin: 0; padding: 14px 12px; font-size: 0.95rem; }
-    .btn-yt { background: linear-gradient(135deg, #ef4444, #b91c1c); }
-    .btn-tidal { background: linear-gradient(135deg, #27272a, #09090b); border: 1px solid #3f3f46; }
-    .btn-reef { background: linear-gradient(135deg, #0d9488, #0f766e); }
-    .btn-insta { background: linear-gradient(135deg, #e1306c, #c13584); }
-    .btn-fb { background: linear-gradient(135deg, #1877f2, #0d65d9); }
-    .btn-flex { display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .legal { text-align: left; font-size: 0.88rem; color: #d6d3d1; }
-    .legal h2 { font-size: 1.1rem; color: #e5a93b; margin-top: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1b1528 0%, #0b0a10 65%, #060609 100%);
+      color: #f5f5f7;
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      width: 100%;
+      max-width: 540px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: #f3d266;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #ffffff, #f3d266);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #b8b8c7;
+      line-height: 1.5;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      color: #ffffff;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.96;
+    }
+    .btn-sub {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.9;
+      margin-top: 3px;
+    }
+    .btn-block {
+      flex-direction: column;
+      gap: 2px;
+    }
+    .btn-hub {
+      background: linear-gradient(135deg, #d4af37 0%, #c84b8a 52%, #6d3df2 100%);
+      box-shadow: 0 8px 24px rgba(200, 75, 138, 0.28);
+    }
+    .btn-store {
+      background: linear-gradient(135deg, #0f766e 0%, #15803d 55%, #b48a1e 100%);
+      border: 1px solid rgba(243, 210, 102, 0.55);
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.25);
+    }
+    .btn-vote {
+      background: linear-gradient(135deg, #b8860b 0%, #f3d266 50%, #b8860b 100%);
+      color: #141108;
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.28);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .grid-2 .btn {
+      margin-bottom: 0;
+    }
+    .btn-yt { background: #c41e1e; }
+    .btn-tidal { background: #1c1d24; border-color: rgba(255,255,255,0.18); }
+    .btn-doggy { background: linear-gradient(135deg, #1d4ed8, #2563eb); }
+    .btn-reef { background: linear-gradient(135deg, #0d9488, #0891b2); }
+    .btn-insta { background: linear-gradient(135deg, #c13584, #e1306c); }
+    .btn-fb { background: #1877f2; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #8f90a6;
+      margin: 20px 0 10px 4px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 22px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #c8c8d6;
+    }
+    .card h2 {
+      font-size: 15px;
+      color: #f3d266;
+      margin-bottom: 8px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12px;
+      color: #7c7d91;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Steven Eric De Bruycker</h1>
-    <p class="subtitle">🎵 Music Artist &amp; 🎮 Indie Game Developer<br>Original songs &amp; fun mobile games from scratch ✨</p>
-    <a class="btn btn-music" id="music-hub-link">
-      <span class="music-badge">🎶 Official Music Hub • All Releases</span>
-      <span class="music-title">🎧 Listen to My Music (Spotify, Apple &amp; YouTube)</span>
-      <span class="music-sub">Mama, Don't Let Go Tonight • Narben aus Gold • Solang der Dom noch steht →</span>
-    </a>
-    <a class="btn btn-vote" id="vote-link">
-      <span class="music-badge">🔥 DistroKid Spotlight Voting</span>
-      <span class="music-title">⭐ Vote for „Mama, Don't Let Go Tonight“</span>
-      <span class="music-sub">Kostenlos abstimmen &amp; auf die offizielle Playlist helfen →</span>
-    </a>
-    <div class="btn-grid">
-      <a class="btn btn-yt btn-flex" id="yt-link"><span>YouTube</span></a>
-      <a class="btn btn-tidal btn-flex" id="tidal-link"><span>TIDAL</span></a>
+  <div class="container">
+    <div class="header">
+      <div class="badge">Official Artist &amp; Indie Dev Hub</div>
+      <h1>Steven Eric De Bruycker</h1>
+      <p class="subtitle">Music Producer • Songwriter • AI Music Videos • Indie Mobile Games</p>
     </div>
-    <a class="btn" id="doggy-link">🐶 Doggy Dash – Info &amp; Datenschutz</a>
-    <a class="btn btn-reef" href="roccos-reef.html">🏝️ Rocco’s Reef – Info &amp; Datenschutz</a>
-    <div class="btn-grid">
-      <a class="btn btn-insta btn-flex" id="insta-link"><span>Instagram</span></a>
-      <a class="btn btn-fb btn-flex" id="fb-link"><span>Facebook</span></a>
-    </div>
-  </div>
-  <div class="card legal">
-    <h2>Impressum (Angaben gemäß § 5 DDG)</h2>
-    <p><strong>Steven Eric De Bruycker</strong><br>Beilsbachstr. 22<br>54673 Neuerburg<br>Deutschland</p>
-    <p><strong>Kontakt:</strong><br>E-Mail: doggydash.support@gmail.com</p>
-  </div>
-  <script>
-    var p = "https:" + "//";
-    document.getElementById("music-hub-link").href = p + "hyperfollow" + ".com/Stevenericdebruycker";
-    document.getElementById("vote-link").href = p + "distrokid" + ".com/spotlight/stevenericdebruycker/vote/";
-    document.getElementById("yt-link").href = p + "www.youtube" + ".com/@stevendebruycker2050";
-    document.getElementById("tidal-link").href = p + "tidal" + ".com/artist/91279365/u";
-    document.getElementById("doggy-link").href = p + "athletic-doggy-dash-run" + ".base44.app/privacy";
-    document.getElementById("insta-link").href = p + "www.instagram" + ".com/steveneric8939";
-    document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
 
-    window.goatcounter = {
-      endpoint: p + "eamost1.goatcounter" + ".com/count"
-    };
-    var gc = document.createElement("script");
-    gc.async = true;
-    gc.src = p + "gc.zgo" + ".at/count.js";
-    document.body.appendChild(gc);
+    <div class="section-label">Music &amp; Direct Downloads</div>
+
+    <a id="music-hub-link" class="btn btn-hub btn-block" href="#" target="_blank" rel="noopener">
+      <span>🎧 Official Music Hub • All Releases</span>
+      <span class="btn-sub">Spotify • Apple Music • iTunes • Amazon Music • TIDAL</span>
+    </a>
+
+    <a id="store-link" class="btn btn-store btn-block" href="#" target="_blank" rel="noopener">
+      <span>💿 Alben &amp; Singles direkt kaufen</span>
+      <span class="btn-sub">Sofort-Download: MP3 • 8K Cover &amp; Lyrics Booklet (Ohne Abo)</span>
+    </a>
+
+    <a id="vote-link" class="btn btn-vote btn-block" href="#" target="_blank" rel="noopener">
+      <span>🔥 DistroKid Playlist Spotlight Voting</span>
+      <span class="btn-sub">Jetzt kostenlos für „Mama, Don't Let Go Tonight“ abstimmen!</span>
+    </a>
+
+    <div class="grid-2">
+      <a id="yt-link" class="btn btn-yt" href="#" target="_blank" rel="noopener">▶️ YouTube</a>
+      <a id="tidal-link" class="btn btn-tidal" href="#" target="_blank" rel="noopener">🎶 TIDAL</a>
+    </div>
+
+    <div class="section-label">Mobile Games &amp; Privacy</div>
+
+    <a id="doggy-link" class="btn btn-doggy" href="#" target="_blank" rel="noopener">🐕 Athletic Doggy Dash Run – Info &amp; Datenschutz</a>
+    <a class="btn btn-reef" href="roccos-reef.html">🐢 Rocco's Reef: Merge &amp; Resort – Info &amp; Datenschutz</a>
+
+    <div class="section-label">Social Media</div>
+
+    <div class="grid-2">
+      <a id="insta-link" class="btn btn-insta" href="#" target="_blank" rel="noopener">📸 Instagram</a>
+      <a id="fb-link" class="btn btn-fb" href="#" target="_blank" rel="noopener">📘 Facebook</a>
+    </div>
+
+    <div class="grid-2">
+      <a id="tiktok-link" class="btn btn-tidal" href="#" target="_blank" rel="noopener">🎵 TikTok</a>
+      <a id="threads-link" class="btn btn-tidal" href="#" target="_blank" rel="noopener">🧵 Threads</a>
+    </div>
+
+    <div class="card">
+      <h2>Impressum (Angaben gemäß § 5 DDG)</h2>
+      <p>
+        <strong>Steven Eric De Bruycker</strong><br />
+        Beilsbachstr. 22<br />
+        54673 Neuerburg<br />
+        Deutschland<br /><br />
+        <strong>Kontakt:</strong><br />
+        E-Mail: doggydash.support@gmail.com<br /><br />
+        Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:<br />
+        Steven Eric De Bruycker, Anschrift wie oben.
+      </p>
+    </div>
+
+    <div class="footer">
+      © 2026 Steven Eric De Bruycker • Alle Rechte vorbehalten
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var p = "https:" + "//";
+      document.getElementById("music-hub-link").href = p + "hyperfollow" + ".com/Stevenericdebruycker";
+      document.getElementById("store-link").href = p + "stevenbruycker.gumroad" + ".com";
+      document.getElementById("vote-link").href = p + "distrokid" + ".com/spotlight/stevenericdebruycker/vote/";
+      document.getElementById("yt-link").href = p + "www.youtube" + ".com/@stevendebruycker2050";
+      document.getElementById("tidal-link").href = p + "tidal" + ".com/artist/91279365/u";
+      document.getElementById("doggy-link").href = p + "athletic-doggy-dash-run.base44" + ".app/privacy";
+      document.getElementById("insta-link").href = p + "www.instagram" + ".com/steveneric8939";
+      document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
+      document.getElementById("tiktok-link").href = p + "www.tiktok" + ".com/@stevendebruycker";
+      document.getElementById("threads-link").href = p + "www.threads" + ".net/@steveneric8939";
+
+      window.goatcounter = {
+        endpoint: p + "eamost1.goatcounter" + ".com/count"
+      };
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = p + "gc.zgo" + ".at/count.js";
+      document.body.appendChild(s);
+    })();
   </script>
 </body>
 </html>
