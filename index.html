@@ -68,8 +68,10 @@
     document.getElementById("insta-link").href = p + "www.instagram" + ".com/steveneric8939";
     document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
 
+    window.goatcounter = {
+      endpoint: p + "eamost1.goatcounter" + ".com/count"
+    };
     var gc = document.createElement("script");
-    gc.setAttribute("data-goatcounter", p + "eamost1.goatcounter" + ".com/count");
     gc.async = true;
     gc.src = p + "gc.zgo" + ".at/count.js";
     document.body.appendChild(gc);
