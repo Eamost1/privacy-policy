@@ -91,6 +91,11 @@
       border: 1px solid rgba(243, 210, 102, 0.55);
       box-shadow: 0 8px 24px rgba(16, 185, 129, 0.25);
     }
+    .btn-paypal {
+      background: linear-gradient(135deg, #172554 0%, #1e40af 55%, #b48a1e 100%);
+      border: 1px solid rgba(243, 210, 102, 0.45);
+      box-shadow: 0 8px 22px rgba(30, 64, 175, 0.28);
+    }
     .btn-vote {
       background: linear-gradient(135deg, #b8860b 0%, #f3d266 50%, #b8860b 100%);
       color: #141108;
@@ -219,7 +224,7 @@
     <div class="header">
       <div class="badge">De Bruycker Records • Indie Dev Hub</div>
       <h1>Steven Eric De Bruycker</h1>
-      <p class="subtitle">Music Producer • Songwriter • AI Music Videos • Indie Mobile Games</p>
+      <p class="subtitle">Music Producer • Songwriter • Music Videos • Indie Mobile Games</p>
     </div>
 
     <div class="section-label">Music &amp; Direct Downloads</div>
@@ -227,6 +232,11 @@
     <a id="store-link" class="btn btn-store btn-block" href="#" target="_blank" rel="noopener">
       <span>💿 Alben &amp; Singles direkt kaufen</span>
       <span class="btn-sub">Sofort-Download: MP3 • 8K Cover &amp; Lyrics Booklet (Ohne Abo)</span>
+    </a>
+
+    <a id="paypal-link" class="btn btn-paypal btn-block" href="#" target="_blank" rel="noopener">
+      <span>💛 Künstler &amp; Projekt direkt unterstützen</span>
+      <span class="btn-sub">Freiwilliger Support via PayPal.Me (@debruyckerrecords)</span>
     </a>
 
     <a id="music-hub-link" class="btn btn-hub btn-block" href="#" target="_blank" rel="noopener">
@@ -305,7 +315,7 @@
         Deutschland<br /><br />
         <strong>Kontakt:</strong><br />
         🎵 Musik &amp; Label: debruyckerrecords@gmail.com<br />
-        🎮 Mobile Games &amp; Support: debruyckerrecords@gmail.com<br /><br />
+        🎮 Mobile Games &amp; Support: roccosreef.support@gmail.com<br /><br />
         Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:<br />
         Steven Eric De Bruycker, Anschrift wie oben.
       </p>
@@ -320,6 +330,7 @@
     (function () {
       var p = "https:" + "//";
       document.getElementById("store-link").href = p + "stevenbruycker.gumroad" + ".com";
+      document.getElementById("paypal-link").href = p + "paypal" + ".me/debruyckerrecords";
       document.getElementById("music-hub-link").href = p + "hyperfollow" + ".com/Stevenericdebruycker";
       document.getElementById("vote-link").href = p + "distrokid" + ".com/spotlight/stevenericdebruycker/vote/";
       document.getElementById("yt-link").href = p + "www.youtube" + ".com/@stevendebruycker2050";
