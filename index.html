@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Steven Eric De Bruycker – Official Music Hub, Store & Mobile Games</title>
+  <title>Steven Eric De Bruycker – De Bruycker Records &amp; Mobile Games</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -124,7 +124,7 @@
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.1);
       border-radius: 16px;
-      padding: 18px;
+      padding: 20px 18px;
       margin-top: 22px;
       font-size: 13px;
       line-height: 1.6;
@@ -133,7 +133,78 @@
     .card h2 {
       font-size: 15px;
       color: #f3d266;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .form-card {
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.07) 0%, rgba(255, 255, 255, 0.03) 100%);
+      border: 1px solid rgba(243, 210, 102, 0.28);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    .form-intro {
+      font-size: 12.5px;
+      color: #b8b8c7;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .form-group {
+      margin-bottom: 13px;
+    }
+    .form-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #e6e6f0;
+      margin-bottom: 6px;
+    }
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(10, 9, 16, 0.88);
+      color: #ffffff;
+      font-size: 14px;
+      font-family: inherit;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: #7c7d91;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      outline: none;
+      border-color: #f3d266;
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+    }
+    .form-textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+    .btn-submit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 18px;
+      margin-top: 4px;
+      border-radius: 14px;
+      border: 1px solid rgba(243, 210, 102, 0.55);
+      background: linear-gradient(135deg, #b8860b 0%, #f3d266 50%, #b8860b 100%);
+      color: #141108;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.25);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+    }
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      opacity: 0.96;
     }
     .footer {
       text-align: center;
@@ -146,21 +217,21 @@
 <body>
   <div class="container">
     <div class="header">
-      <div class="badge">Official Artist &amp; Indie Dev Hub</div>
+      <div class="badge">De Bruycker Records • Indie Dev Hub</div>
       <h1>Steven Eric De Bruycker</h1>
       <p class="subtitle">Music Producer • Songwriter • AI Music Videos • Indie Mobile Games</p>
     </div>
 
     <div class="section-label">Music &amp; Direct Downloads</div>
 
-    <a id="music-hub-link" class="btn btn-hub btn-block" href="#" target="_blank" rel="noopener">
-      <span>🎧 Official Music Hub • All Releases</span>
-      <span class="btn-sub">Spotify • Apple Music • iTunes • Amazon Music • TIDAL</span>
-    </a>
-
     <a id="store-link" class="btn btn-store btn-block" href="#" target="_blank" rel="noopener">
       <span>💿 Alben &amp; Singles direkt kaufen</span>
       <span class="btn-sub">Sofort-Download: MP3 • 8K Cover &amp; Lyrics Booklet (Ohne Abo)</span>
+    </a>
+
+    <a id="music-hub-link" class="btn btn-hub btn-block" href="#" target="_blank" rel="noopener">
+      <span>🎧 Official Music Hub • All Releases</span>
+      <span class="btn-sub">Spotify • Apple Music • iTunes • Amazon Music • TIDAL</span>
     </a>
 
     <a id="vote-link" class="btn btn-vote btn-block" href="#" target="_blank" rel="noopener">
@@ -189,31 +260,67 @@
       <a id="tiktok-link" class="btn btn-tidal" href="#" target="_blank" rel="noopener">🎵 TikTok</a>
       <a id="threads-link" class="btn btn-tidal" href="#" target="_blank" rel="noopener">🧵 Threads</a>
     </div>
+    <div class="card form-card">
+      <h2>✉️ Kontakt &amp; Anfragen</h2>
+      <p class="form-intro">Fragen zu Musik-Releases, DJ-Paketen, Presse oder Support zu meinen Mobile Games? Schreib mir direkt eine Nachricht:</p>
+      <form id="contact-form" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="topic">🎯 Bereich / Projekt auswählen</label>
+          <select class="form-select" id="topic" name="app" required>
+            <option value="De Bruycker Records">🎵 De Bruycker Records (Musik / DJ-Paket / Presse)</option>
+            <option value="Rocco's Reef: Merge & Resort">🐢 Rocco's Reef: Merge &amp; Resort (App-Support)</option>
+            <option value="Athletic Doggy Dash Run">🐕 Athletic Doggy Dash Run (App-Support)</option>
+            <option value="Allgemeine Anfrage">💬 Allgemeine Anfrage</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="sender-name">👤 Dein Name / Verein / Firma</label>
+          <input class="form-input" type="text" id="sender-name" name="name" placeholder="z. B. Max Mustermann oder KG Kölsche Jecken" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">📧 Deine E-Mail-Adresse</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="name@beispiel.de" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="message">📝 Deine Nachricht</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Schreib mir gerne dein Anliegen..." required></textarea>
+        </div>
+
+        <button class="btn-submit" type="submit">
+          <span>🚀 Nachricht absenden</span>
+        </button>
+      </form>
+    </div>
 
     <div class="card">
-      <h2>Impressum (Angaben gemäß § 5 DDG)</h2>
+      <h2>⚖️ Impressum (Angaben gemäß § 5 DDG)</h2>
       <p>
-        <strong>Steven Eric De Bruycker</strong><br />
+        <strong>De Bruycker Records</strong><br />
+        Inhaber: Steven Eric De Bruycker<br />
         Beilsbachstr. 22<br />
         54673 Neuerburg<br />
         Deutschland<br /><br />
         <strong>Kontakt:</strong><br />
-        E-Mail: doggydash.support@gmail.com<br /><br />
+        🎵 Musik &amp; Label: debruyckerrecords@gmail.com<br />
+        🎮 Mobile Games &amp; Support: roccosreef.support@gmail.com<br /><br />
         Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:<br />
         Steven Eric De Bruycker, Anschrift wie oben.
       </p>
     </div>
 
     <div class="footer">
-      © 2026 Steven Eric De Bruycker • Alle Rechte vorbehalten
+      © 2026 De Bruycker Records • Steven Eric De Bruycker • Alle Rechte vorbehalten
     </div>
   </div>
 
   <script>
     (function () {
       var p = "https:" + "//";
-      document.getElementById("music-hub-link").href = p + "hyperfollow" + ".com/Stevenericdebruycker";
       document.getElementById("store-link").href = p + "stevenbruycker.gumroad" + ".com";
+      document.getElementById("music-hub-link").href = p + "hyperfollow" + ".com/Stevenericdebruycker";
       document.getElementById("vote-link").href = p + "distrokid" + ".com/spotlight/stevenericdebruycker/vote/";
       document.getElementById("yt-link").href = p + "www.youtube" + ".com/@stevendebruycker2050";
       document.getElementById("tidal-link").href = p + "tidal" + ".com/artist/91279365/u";
@@ -222,6 +329,17 @@
       document.getElementById("fb-link").href = p + "www.facebook" + ".com/profile.php?id=100006244808764";
       document.getElementById("tiktok-link").href = p + "www.tiktok" + ".com/@stevendebruycker";
       document.getElementById("threads-link").href = p + "www.threads" + ".net/@steveneric8939";
+
+      var formEl = document.getElementById("contact-form");
+      var topicEl = document.getElementById("topic");
+      var musicAction = p + "formspree" + ".io/f/maejyzya";
+      var gamesAction = p + "formspree" + ".io/f/mrpqkanl";
+
+      function updateFormAction() {
+        formEl.action = (topicEl.value === "De Bruycker Records") ? musicAction : gamesAction;
+      }
+      updateFormAction();
+      topicEl.addEventListener("change", updateFormAction);
 
       window.goatcounter = {
         endpoint: p + "eamost1.goatcounter" + ".com/count"
